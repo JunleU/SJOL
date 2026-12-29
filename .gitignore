@@ -167,3 +167,4 @@ TODO.md
 
 # dev temp test
 .test/
+node_modules/
